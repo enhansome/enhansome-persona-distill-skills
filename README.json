@@ -19,7 +19,7 @@
             "open_issues": 1,
             "owner": "alchaincyf",
             "repo": "nuwa-skill",
-            "stars": 39311,
+            "stars": 39407,
             "topics": [
               "agent-skills",
               "ai-agents",
@@ -61,7 +61,7 @@
             "open_issues": 22,
             "owner": "notdog1998",
             "repo": "yourself-skill",
-            "stars": 3552,
+            "stars": 3555,
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
@@ -82,7 +82,7 @@
             "open_issues": 8,
             "owner": "agenmod",
             "repo": "immortal-skill",
-            "stars": 1165,
+            "stars": 1168,
             "topics": [
               "agent-skills",
               "ai-agent",
@@ -117,7 +117,7 @@
             "open_issues": 0,
             "owner": "swaylq",
             "repo": "master-skill",
-            "stars": 226,
+            "stars": 230,
             "topics": [
               "agent",
               "agent-skills",
@@ -257,6 +257,45 @@
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
+        },
+        {
+          "node_type": "item",
+          "title": "私教.skill",
+          "description": "从指定技能中提炼学习路径，生成能跟踪进度并按学习水平调整练习与反馈的私教技能。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "私教.skill — 输入任何想学的技能，蒸馏出一个带你从 0 学会它的有状态私教 skill",
+            "homepage": "https://swaylq.github.io/sijiao-skill/",
+            "id": 1271096888,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-08-28T11:56:25Z",
+            "open_issues": 1,
+            "owner": "swaylq",
+            "repo": "sijiao-skill",
+            "stars": 21,
+            "topics": [
+              "agent-skills",
+              "ai-agent",
+              "ai-tutor",
+              "claude",
+              "claude-code",
+              "claude-skill",
+              "education",
+              "knowledge-distillation",
+              "learning",
+              "llm",
+              "open-source",
+              "private-tutor",
+              "prompt-engineering",
+              "sijiao",
+              "sijiao-skill",
+              "spaced-repetition",
+              "tutor"
+            ]
+          },
+          "first_seen": "2026-11-30T22:27:22.877Z"
         },
         {
           "node_type": "item",
@@ -410,7 +449,7 @@
             "open_issues": 75,
             "owner": "titanwings",
             "repo": "distilly",
-            "stars": 26939,
+            "stars": 26960,
             "topics": [
               "agent-skills",
               "agentic-ai",
@@ -555,6 +594,27 @@
             ]
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
+        },
+        {
+          "node_type": "item",
+          "title": "老板.skill",
+          "description": "从工作材料中提炼管理者的判断标准、评审风格与沟通预期（原项目的公开副本）。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1198210589,
+            "language": null,
+            "license": null,
+            "last_commit": "2026-03-31T14:26:28Z",
+            "open_issues": 0,
+            "owner": "MengxinCHEN-91",
+            "repo": "boss-skills",
+            "stars": 0,
+            "topics": []
+          },
+          "first_seen": "2026-11-30T22:27:22.877Z"
         }
       ],
       "title": "职场与学术关系"
@@ -578,7 +638,7 @@
             "open_issues": 21,
             "owner": "therealXiaomanChu",
             "repo": "ex-skill",
-            "stars": 6662,
+            "stars": 6670,
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
@@ -744,7 +804,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "zhangxuefeng-skill",
-            "stars": 10841,
+            "stars": 10846,
             "topics": [
               "agent-skills",
               "career-planning",
@@ -786,7 +846,7 @@
             "open_issues": 21,
             "owner": "HughYau",
             "repo": "qiushi-skill",
-            "stars": 3953,
+            "stars": 3952,
             "topics": [
               "ai-agents",
               "methodology",
@@ -812,7 +872,7 @@
             "open_issues": 19,
             "owner": "hotcoffeeshake",
             "repo": "tong-jincheng-skill",
-            "stars": 3016,
+            "stars": 3015,
             "topics": [
               "ai-wingman",
               "claude-code",
@@ -843,7 +903,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "x-mentor-skill",
-            "stars": 1355,
+            "stars": 1357,
             "topics": [
               "agent-skills",
               "claude-code",
@@ -947,7 +1007,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "elon-musk-skill",
-            "stars": 587,
+            "stars": 588,
             "topics": [
               "agent-skills",
               "claude-code",
@@ -988,7 +1048,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "munger-skill",
-            "stars": 410,
+            "stars": 411,
             "topics": [
               "agent-skills",
               "charlie-munger",
@@ -1364,7 +1424,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "mrbeast-skill",
-            "stars": 126,
+            "stars": 127,
             "topics": [
               "agent-skills",
               "claude-code",
@@ -1502,6 +1562,33 @@
         },
         {
           "node_type": "item",
+          "title": "jp-essay",
+          "description": "将 Jordan Peterson 写作指南中的提问、阅读、提纲与修改方法改编为 Claude Code 的文章写作工作流，并加入基于来源的事实核查。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A Claude Code skill that makes a model write an essay the slow way, with a script checking every step.",
+            "homepage": "https://jpessay.com",
+            "id": 1433609048,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-11-01T15:57:46Z",
+            "open_issues": 1,
+            "owner": "lucasbabur",
+            "repo": "jp-essay",
+            "stars": 55,
+            "topics": [
+              "ai-writing",
+              "claude-code",
+              "claude-skill",
+              "essay-writing",
+              "writing"
+            ]
+          },
+          "first_seen": "2026-11-30T22:27:22.877Z"
+        },
+        {
+          "node_type": "item",
           "title": "卡尔·马克思的思维框架与批判方法",
           "description": "蒸馏自马克思 17 部原典，提炼其批判框架与辩证方法，提供日常对话与学术深析双模式输出。",
           "children": [],
@@ -1537,7 +1624,7 @@
             "open_issues": 2,
             "owner": "baojiachen0214",
             "repo": "karlmarx-skill",
-            "stars": 23,
+            "stars": 24,
             "topics": [
               "ai",
               "chatgpt",
@@ -1660,6 +1747,48 @@
         },
         {
           "node_type": "item",
+          "title": "Maoxuan Product Agent",
+          "description": "提炼《矛盾论》与《实践论》中的分析方法，用于识别互联网产品工作的核心阻塞并验证下一步行动。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "从《矛盾论》《实践论》完整方法论蒸馏的中文 AI 产品经理（AI Product Manager）/ Product Decision Agent Skill：解决需求、增长、运营、数据与项目协作；支持 Codex、Claude Code、Cursor",
+            "homepage": "https://atdy.github.io/maoxuan-product-agent/",
+            "id": 1295924302,
+            "language": "Markdown",
+            "license": "MIT",
+            "last_commit": "2026-07-10T07:45:03Z",
+            "open_issues": 0,
+            "owner": "atdy",
+            "repo": "maoxuan-product-agent",
+            "stars": 6,
+            "topics": [
+              "agent-skill",
+              "agent-skills",
+              "ai-agent",
+              "ai-product-manager",
+              "chinese",
+              "claude-code",
+              "claude-code-skill",
+              "claude-skills",
+              "codex",
+              "cursor",
+              "decision-making",
+              "growth-strategy",
+              "maoxuan",
+              "on-contradiction",
+              "on-practice",
+              "product-decision",
+              "product-management",
+              "product-manager",
+              "product-operations",
+              "product-strategy"
+            ]
+          },
+          "first_seen": "2026-11-30T22:27:22.877Z"
+        },
+        {
+          "node_type": "item",
           "title": "鲁迅的思维框架与反讽笔法",
           "description": "蒸馏自鲁迅全集 305 篇及许寿裳年谱，提炼其撕假面的反讽笔法、\"瞒和骗\"批判框架与冷彻表达视角。",
           "children": [],
@@ -1747,6 +1876,27 @@
         },
         {
           "node_type": "item",
+          "title": "4A老登",
+          "description": "提炼叶茂中、小马宋与史玉柱的广告营销方法，用于分析市场问题与比较营销策略。",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "中国广告营销实战方法论框架 — 基于叶茂中、小马宋、史玉柱三人方法论 | FIDELITY 93/100 等级A",
+            "homepage": null,
+            "id": 1306516137,
+            "language": null,
+            "license": null,
+            "last_commit": "2026-07-20T11:04:09Z",
+            "open_issues": 0,
+            "owner": "Edwardvi",
+            "repo": "4alaodeng",
+            "stars": 0,
+            "topics": []
+          },
+          "first_seen": "2026-11-30T22:27:22.877Z"
+        },
+        {
+          "node_type": "item",
           "title": "AI 维舟.skill",
           "description": "提炼维舟在社会议题上的心智与思维框架，形成可复用的方法论视角，用于分析热点议题或评价具体观点。",
           "children": [],
@@ -1809,7 +1959,7 @@
             "open_issues": 14,
             "owner": "jinchenma94",
             "repo": "bazi-skill",
-            "stars": 4304,
+            "stars": 4321,
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
@@ -1830,7 +1980,7 @@
             "open_issues": 0,
             "owner": "FANzR-arch",
             "repo": "Numerologist_skills",
-            "stars": 2245,
+            "stars": 2255,
             "topics": [
               "agent-skills",
               "chinese-astrology",
@@ -1859,7 +2009,7 @@
             "open_issues": 4,
             "owner": "Ming-H",
             "repo": "yinyuan-skills",
-            "stars": 660,
+            "stars": 662,
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
@@ -1880,7 +2030,7 @@
             "open_issues": 1,
             "owner": "voidforall",
             "repo": "fengshui.skill",
-            "stars": 629,
+            "stars": 630,
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
@@ -1897,11 +2047,11 @@
             "id": 1201167354,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T00:28:48Z",
-            "open_issues": 7,
+            "last_commit": "2026-11-30T00:13:43Z",
+            "open_issues": 10,
             "owner": "xr843",
             "repo": "Master-skill",
-            "stars": 608,
+            "stars": 609,
             "topics": [
               "agent-skills",
               "ai-persona",
@@ -1950,7 +2100,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:44:47.056Z",
+    "last_updated": "2026-11-30T22:27:22.877Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
@@ -1958,11 +2108,11 @@
       "id": 1203185600,
       "language": "JavaScript",
       "license": "CC0-1.0",
-      "last_commit": "2026-11-29T12:45:22Z",
-      "open_issues": 4,
-      "owner": "asdfaedfae",
-      "repo": "fade",
-      "stars": 4768,
+      "last_commit": "2026-11-29T21:46:19Z",
+      "open_issues": 0,
+      "owner": "htrftygbyun",
+      "repo": "ftgu",
+      "stars": 4769,
       "topics": [
         "agent-skills",
         "awesome",
@@ -1970,9 +2120,9 @@
         "persona-distill"
       ]
     },
-    "original_repository_sha": "120f1dcfbf148d98ee7cfcfddede42a5292201f0",
+    "original_repository_sha": "c39e9961eb7e960b8f85eeeb5e054ba0bd70efab",
     "enhanced_repository": "enhansome/enhansome-persona-distill-skills",
     "enhanced_repository_description": null,
-    "title": "Awesome fade with stars"
+    "title": "Awesome ftgu with stars"
   }
 }

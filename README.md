@@ -1,4 +1,4 @@
-# Awesome fade with stars
+# Awesome ftgu with stars
 
 <!-- renoise-banner -->
 
@@ -60,15 +60,16 @@
 
 ## 自我蒸馏与元工具
 
-* [女娲.skill](https://github.com/alchaincyf/nuwa-skill) ⭐ 39,311 | 🐛 1 | 🌐 Python | 📅 2026-11-21 - 从个人的心智模型、决策启发式与表达模式中提炼可复用技能。
-* [自己.skill](https://github.com/notdog1998/yourself-skill) ⭐ 3,552 | 🐛 22 | 🌐 Python | 📅 2026-04-01 - 将个人对话与记录整理为自我蒸馏助手。
-* [永生.skill](https://github.com/agenmod/immortal-skill) ⭐ 1,165 | 🐛 8 | 🌐 Python | 📅 2026-04-15 - 从聊天记录与相关资料中整理多维数字人格画像。
-* [大师.skill](https://github.com/swaylq/master-skill) ⭐ 226 | 🐛 0 | 🌐 Shell | 📅 2026-09-06 - 从一个具体行业的从业经验中提炼判断方式、决策框架与工具习惯，形成可复用的方法论 skill。
+* [女娲.skill](https://github.com/alchaincyf/nuwa-skill) ⭐ 39,407 | 🐛 1 | 🌐 Python | 📅 2026-11-21 - 从个人的心智模型、决策启发式与表达模式中提炼可复用技能。
+* [自己.skill](https://github.com/notdog1998/yourself-skill) ⭐ 3,555 | 🐛 22 | 🌐 Python | 📅 2026-04-01 - 将个人对话与记录整理为自我蒸馏助手。
+* [永生.skill](https://github.com/agenmod/immortal-skill) ⭐ 1,168 | 🐛 8 | 🌐 Python | 📅 2026-04-15 - 从聊天记录与相关资料中整理多维数字人格画像。
+* [大师.skill](https://github.com/swaylq/master-skill) ⭐ 230 | 🐛 0 | 🌐 Shell | 📅 2026-09-06 - 从一个具体行业的从业经验中提炼判断方式、决策框架与工具习惯，形成可复用的方法论 skill。
 * [Forge Skill](https://github.com/YIKUAIBANZI/forge-skill) ⭐ 139 | 🐛 2 | 🌐 Python | 📅 2026-04-08 - 将自我蒸馏与他人蒸馏拆分为独立流程，用于自我镜像、记忆整理与角色化对话。
 * [数字人生.skills](https://github.com/wildbyteai/digital-life) ⭐ 69 | 🐛 0 | 🌐 Python | 📅 2026-06-30 - 从个人在日常工具中留下的数字痕迹中提炼结构化自我画像。
 * [反蒸馏 Skill](https://github.com/lcmomo/my-anti-distill) ⭐ 41 | 🐛 1 | 📅 2026-04-02 - 将可公开分发的技能内容与私有经验备份拆分管理，用于技能交付场景。
 * [VibePortrait](https://github.com/dadwadw233/VibePortrait) ⭐ 26 | 🐛 2 | 🌐 HTML | 📅 2026-04-08 - 从 Vibe Coding 对话中提炼开发者画像、开发技能与偏好。
 * [数字生命开源计划](https://github.com/weixr18/my-digital-life) ⭐ 22 | 🐛 0 | 📅 2026-04-09 - 提供一套将个人知识库升级为数字分身的框架。
+* [私教.skill](https://github.com/swaylq/sijiao-skill) ⭐ 21 | 🐛 1 | 🌐 Python | 📅 2026-08-28 - 从指定技能中提炼学习路径，生成能跟踪进度并按学习水平调整练习与反馈的私教技能。
 * [八字人格](https://github.com/cantian-ai/bazi-persona-skill) ⭐ 17 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-12 - 基于生辰八字，生成会聊天、有情绪、会随时间变化的AI人格。
 * [诸子.skill](https://github.com/linzzzzzz/zhuzi-skill) ⭐ 17 | 🐛 0 | 📅 2026-04-12 - 让多个已存在的人格 skill 围绕同一问题展开结构化辩论，支持自动选人、按轮交锋与中立总结。
 * [midas.skill](https://github.com/realteamprinz/midas-skill) ⭐ 13 | 🐛 0 | 🌐 Python | 📅 2026-04-09 - 从任意公众人物中提炼出六维度财富操作系统（赚钱引擎、交易架构、投资逻辑、风险画像、杠杆模型、退出路径），也可从个人日常数据中挖掘财富信号。
@@ -78,17 +79,17 @@
 
 ## 职场与学术关系
 
-* [同事.skill](https://github.com/titanwings/colleague-skill) ⭐ 26,939 | 🐛 75 | 🌐 Python | 📅 2026-10-13 - 从团队资料中整理前同事的工作上下文、习惯与沟通方式。
+* [同事.skill](https://github.com/titanwings/colleague-skill) ⭐ 26,960 | 🐛 75 | 🌐 Python | 📅 2026-10-13 - 从团队资料中整理前同事的工作上下文、习惯与沟通方式。
 * [导师.skill](https://github.com/ybq22/supervisor) ⭐ 178 | 🐛 7 | 🌐 JavaScript | 📅 2026-04-07 - 将导师的指导风格整理为面向学生与教育工作者的导师助手。
 * [师兄.skill](https://github.com/zhanghaichao520/senpai-skill) ⭐ 91 | 🐛 2 | 🌐 Python | 📅 2026-08-31 - 从课题组材料中提炼资深成员的指导方式与救火风格。
 * [大学老师.skill](https://github.com/CommitHu502Craft/professor-skill) ⭐ 67 | 🐛 6 | 🌐 Python | 📅 2026-04-11 - 从课程资料与教师风格中整理复习重点、题型偏好与评分线索。
 * [HR.skill](https://github.com/Schlaflied/hr-skill) ⭐ 16 | 🐛 0 | 📅 2026-04-06 - 从拒信与招聘流程中整理 HR 的沟通逻辑与决策模式，用于反向拆解筛选标准并重构求职叙事。
 * [roast-cold-email-skill](https://github.com/Schlaflied/roast-cold-email-skill) ⭐ 4 | 🐛 1 | 📅 2026-04-07 - 从公司公开信息与招聘材料中整理批评性求职邮件写法，用于生成有理有据的冷联系求职邮件。
-* [老板.skill](https://github.com/vogtsw/boss-skills) - 从工作材料中提炼管理者的判断标准、评审风格与沟通预期。
+* [老板.skill](https://github.com/MengxinCHEN-91/boss-skills) ⭐ 0 | 🐛 0 | 📅 2026-03-31 - 从工作材料中提炼管理者的判断标准、评审风格与沟通预期（原项目的公开副本）。
 
 ## 亲密关系与家庭记忆
 
-* [前任.skill](https://github.com/therealXiaomanChu/ex-skill) ⭐ 6,662 | 🐛 21 | 🌐 Python | 📅 2026-04-08 - 从私人记录中整理说话方式与共同记忆，用于回忆与关系梳理。
+* [前任.skill](https://github.com/therealXiaomanChu/ex-skill) ⭐ 6,670 | 🐛 21 | 🌐 Python | 📅 2026-04-08 - 从私人记录中整理说话方式与共同记忆，用于回忆与关系梳理。
 * [暗恋对象.skill](https://github.com/xiaoheizi8/crush-skills) ⭐ 377 | 🐛 4 | 🌐 Python | 📅 2026-10-03 - 从聊天、照片与社交痕迹中提炼对话风格，用于个人回望与情感整理。
 * [恋爱训练营.skill](https://github.com/TammyTan516/relationship-training-skill) ⭐ 137 | 🐛 3 | 🌐 HTML | 📅 2026-04-09 - 基于聊天记录模拟心动对象的沟通风格，帮助用户在安全沙盒中练习表达、邀约与关系修复。
 * [父母.skill](https://github.com/xiaoheizi8/parents-skills) ⭐ 59 | 🐛 2 | 🌐 Python | 📅 2026-04-02 - 从个人材料中提炼父母的语气、习惯与家庭记忆。
@@ -98,14 +99,14 @@
 
 ## 公众人物与方法论视角
 
-* [张雪峰.skill](https://github.com/alchaincyf/zhangxuefeng-skill) ⭐ 10,841 | 🐛 0 | 📅 2026-10-13 - 提炼张雪峰在升学、考试与职业规划方面的实用框架，形成可复用的方法论视角。
-* [求是 Skill](https://github.com/HughYau/qiushi-skill) ⭐ 3,953 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-27 - 从相关思想方法中整理实事求是、调查研究与战略判断等工具，形成可复用的问题分析框架。
-* [童锦程.skill](https://github.com/hotcoffeeshake/tong-jincheng-skill) ⭐ 3,016 | 🐛 19 | 📅 2026-11-23 - 提炼童锦程在人际关系与情感判断上的直白视角与启发式。
-* [X 导师.skill](https://github.com/alchaincyf/x-mentor-skill) ⭐ 1,355 | 🐛 0 | 📅 2026-10-13 - 整合多位社交平台创作者的写作与增长打法，形成统一的导师式方法论技能。
+* [张雪峰.skill](https://github.com/alchaincyf/zhangxuefeng-skill) ⭐ 10,846 | 🐛 0 | 📅 2026-10-13 - 提炼张雪峰在升学、考试与职业规划方面的实用框架，形成可复用的方法论视角。
+* [求是 Skill](https://github.com/HughYau/qiushi-skill) ⭐ 3,952 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-27 - 从相关思想方法中整理实事求是、调查研究与战略判断等工具，形成可复用的问题分析框架。
+* [童锦程.skill](https://github.com/hotcoffeeshake/tong-jincheng-skill) ⭐ 3,015 | 🐛 19 | 📅 2026-11-23 - 提炼童锦程在人际关系与情感判断上的直白视角与启发式。
+* [X 导师.skill](https://github.com/alchaincyf/x-mentor-skill) ⭐ 1,357 | 🐛 0 | 📅 2026-10-13 - 整合多位社交平台创作者的写作与增长打法，形成统一的导师式方法论技能。
 * [毛选.skill](https://github.com/leezythu/maoxuan-skill) ⭐ 1,316 | 🐛 3 | 📅 2026-08-19 - 提炼《毛选》中的矛盾分析、根据地思维与战略判断框架，形成可复用的方法论视角。
 * [乔布斯.skill](https://github.com/alchaincyf/steve-jobs-skill) ⭐ 989 | 🐛 0 | 📅 2026-11-15 - 提炼史蒂夫·乔布斯的产品判断、叙事风格与决策启发式，形成可复用的方法论框架。
-* [马斯克.skill](https://github.com/alchaincyf/elon-musk-skill) ⭐ 587 | 🐛 0 | 📅 2026-11-15 - 提炼埃隆·马斯克的第一性原理与产品思维，形成可复用的决策框架。
-* [芒格.skill](https://github.com/alchaincyf/munger-skill) ⭐ 410 | 🐛 0 | 📅 2026-11-15 - 提炼查理·芒格的跨学科心智模型与决策启发式，形成可复用的方法论框架。
+* [马斯克.skill](https://github.com/alchaincyf/elon-musk-skill) ⭐ 588 | 🐛 0 | 📅 2026-11-15 - 提炼埃隆·马斯克的第一性原理与产品思维，形成可复用的决策框架。
+* [芒格.skill](https://github.com/alchaincyf/munger-skill) ⭐ 411 | 🐛 0 | 📅 2026-11-15 - 提炼查理·芒格的跨学科心智模型与决策启发式，形成可复用的方法论框架。
 * [新青年.Skill](https://github.com/SamadhiFire/xinqingnian-skill) ⭐ 378 | 🐛 0 | 🌐 HTML | 📅 2026-08-12 - 把“新中国最会解决问题的脑子”请来，当一次“临时参谋”。把《毛选》157篇文章进行蒸馏，将其方法论变成可执行的现实分析 skill。
 * [Karpathy.skill](https://github.com/alchaincyf/karpathy-skill) ⭐ 335 | 🐛 0 | 📅 2026-11-15 - 提炼 Andrej Karpathy 对 AI 工程、教育与研究的思考框架，形成可复用的方法论视角。
 * [费曼.skill](https://github.com/alchaincyf/feynman-skill) ⭐ 326 | 🐛 0 | 📅 2026-11-15 - 提炼理查德·费曼的解释风格与求真启发式，形成可复用的方法论框架。
@@ -116,44 +117,46 @@
 * [峰哥亡命天涯 Skill](https://github.com/rottenpen/fengge-wangmingtianya-perspective) ⭐ 192 | 🐛 3 | 📅 2026-04-07 - 提炼“峰哥亡命天涯”的现实主义、止损导向与黑色幽默式表达结构，形成可复用的方法论视角。
 * [张一鸣.skill](https://github.com/alchaincyf/zhang-yiming-skill) ⭐ 184 | 🐛 0 | 📅 2026-10-13 - 提炼张一鸣的产品、组织与战略判断框架，形成可复用的方法论视角。
 * [塔勒布.skill](https://github.com/alchaincyf/taleb-skill) ⭐ 136 | 🐛 0 | 📅 2026-10-13 - 提炼纳西姆·塔勒布关于反脆弱与风险的启发式，形成可复用的方法论框架。
-* [MrBeast.skill](https://github.com/alchaincyf/mrbeast-skill) ⭐ 126 | 🐛 0 | 🌐 Python | 📅 2026-10-13 - 提炼 MrBeast 的内容选题、包装与观众留存方法，形成可复用的创作打法。
+* [MrBeast.skill](https://github.com/alchaincyf/mrbeast-skill) ⭐ 127 | 🐛 0 | 🌐 Python | 📅 2026-10-13 - 提炼 MrBeast 的内容选题、包装与观众留存方法，形成可复用的创作打法。
 * [毛泽东.skill](https://github.com/wwwaapplleecu-source/mao-skill) ⭐ 113 | 🐛 0 | 🌐 Python | 📅 2026-04-09 - 基于公开著作提炼毛泽东的思想框架与方法论视角。
 * [PG.skill](https://github.com/alchaincyf/paul-graham-skill) ⭐ 108 | 🐛 0 | 📅 2026-10-13 - 提炼 Paul Graham 关于创业、写作与独立思考的框架，形成可复用的方法论视角。
 * [Ilya.skill](https://github.com/alchaincyf/ilya-sutskever-skill) ⭐ 56 | 🐛 0 | 📅 2026-10-13 - 提炼 Ilya Sutskever 对规模化、研究突破与超级智能的判断框架，形成可复用的方法论视角。
+* [jp-essay](https://github.com/lucasbabur/jp-essay) ⭐ 55 | 🐛 1 | 🌐 Python | 📅 2026-11-01 - 将 Jordan Peterson 写作指南中的提问、阅读、提纲与修改方法改编为 Claude Code 的文章写作工作流，并加入基于来源的事实核查。
 * [卡尔·马克思的思维框架与批判方法](https://github.com/youaifuou/karl-marx-skill) ⭐ 45 | 🐛 0 | 📅 2026-04-15 - 蒸馏自马克思 17 部原典，提炼其批判框架与辩证方法，提供日常对话与学术深析双模式输出。
-* [KarlMarx Skill](https://github.com/baojiachen0214/karlmarx-skill) ⭐ 23 | 🐛 2 | 📅 2026-04-05 - 提炼马克思主义的结构分析、矛盾分析与实践检验方法，形成用于深层问题分析的方法论框架。
+* [KarlMarx Skill](https://github.com/baojiachen0214/karlmarx-skill) ⭐ 24 | 🐛 2 | 📅 2026-04-05 - 提炼马克思主义的结构分析、矛盾分析与实践检验方法，形成用于深层问题分析的方法论框架。
 * [常熟阿诺（加州盛亦陶） Skill](https://github.com/Ricardo-Vv/changshu-anuo) ⭐ 12 | 🐛 0 | 📅 2026-04-08 - 提炼常熟阿诺关于“左右脑互搏”的表达与分析视角，形成可复用的方法论框架。
 * [郭德纲.skill](https://github.com/ByteRax/guodegang-skills) ⭐ 12 | 🐛 0 | 📅 2026-04-09 - 提炼郭德纲的表达结构、处世判断与职业方法，形成可复用的方法论视角。
 * [zizek-skill](https://github.com/JikunR/zizek-skill) ⭐ 10 | 🐛 0 | 📅 2026-04-09 - 以齐泽克式的问题意识整理前提追问、欲望追踪与矛盾揭示方法，形成可复用的分析工具。
 * [内娱.skill](https://github.com/yanghaoraneve/star-skill) ⭐ 9 | 🐛 2 | 🌐 Python | 📅 2026-04-06 - 从歌词、视频、微博与评论中整理歌手或偶像的表达风格与互动方式，形成可对话的数字人格助手。
 * [liangxi-skills](https://github.com/1sh1ro/liangxi-skills) ⭐ 6 | 🐛 1 | 📅 2026-04-10 - 从公开可见的 X 内容与交易复盘中提炼凉兮的结构判断、风险习惯与中文交易表达，形成可复用的交易方法论视角。
+* [Maoxuan Product Agent](https://github.com/atdy/maoxuan-product-agent) ⭐ 6 | 🐛 0 | 🌐 Markdown | 📅 2026-07-10 - 提炼《矛盾论》与《实践论》中的分析方法，用于识别互联网产品工作的核心阻塞并验证下一步行动。
 * [鲁迅的思维框架与反讽笔法](https://github.com/youaifuou/luxun-skill) ⭐ 4 | 🐛 0 | 📅 2026-05-13 - 蒸馏自鲁迅全集 305 篇及许寿裳年谱，提炼其撕假面的反讽笔法、"瞒和骗"批判框架与冷彻表达视角。
 * [陈泽.skill](https://github.com/fisher-yu-like/chenze-skill) ⭐ 3 | 🐛 0 | 🌐 HTML | 📅 2026-04-23 - 主播陈泽的思维操作系统，用陈泽的认知框架分析你的问题。
 * [王二.skill](https://github.com/fisher-yu-like/wang-er-skill) ⭐ 3 | 🐛 0 | 🌐 HTML | 📅 2026-04-23 - 提炼王小波作品中“王二”这个角色的精神与思维方式，形成可复用的方法论框架。
 * [罗布派克.skill](https://github.com/smallnest/rob-pike-skill) ⭐ 2 | 🐛 0 | 📅 2026-04-09 - 提炼 Rob Pike 在 Unix、Go 与工程设计中的技术判断与表达风格，形成可复用的方法论视角。
+* [4A老登](https://github.com/Edwardvi/4alaodeng) ⭐ 0 | 🐛 0 | 📅 2026-07-20 - 提炼叶茂中、小马宋与史玉柱的广告营销方法，用于分析市场问题与比较营销策略。
 * [AI 维舟.skill](https://github.com/TerryTian-tech/AIWeiZhou-skill) ⭐ 0 | 🐛 0 | 📅 2026-04-13 - 提炼维舟在社会议题上的心智与思维框架，形成可复用的方法论视角，用于分析热点议题或评价具体观点。
 * [Justin Bieber ·Skill](https://github.com/fisher-yu-like/justin-bieber-skill) ⭐ 0 | 🐛 0 | 📅 2026-04-23 - Justin Bieber 的思维操作系统，结合经历与创作与你交谈。
-* [米塞斯方法论](https://github.com/LijiayuDeng/mises-perspective) - 提炼路德维希·冯·米塞斯关于人类行为学、经济计算与干预主义批判的分析框架，形成可复用的政治经济学与制度分析方法论视角。
 
 ## 精神性与专门化主题
 
-* [赛博算命 Skill](https://github.com/jinchenma94/bazi-skill) ⭐ 4,304 | 🐛 14 | 🌐 Python | 📅 2026-08-17 - 基于出生信息与传统命理典籍整理四柱排盘与分析方法。
-* [Numerologist Skills](https://github.com/FANzR-arch/Numerologist_skills) ⭐ 2,245 | 🐛 0 | 🌐 Python | 📅 2026-11-28 - 用结构化知识库与脚本化约束整理奇门遁甲、紫微斗数等术数技能。
-* [月老·姻缘测算 Skills](https://github.com/Ming-H/yinyuan-skills) ⭐ 660 | 🐛 4 | 📅 2026-04-05 - 将姻缘测算整理为多模式传统术数技能，用于合婚、求签与桃花运势分析。
-* [堪舆子](https://github.com/voidforall/fengshui.skill) ⭐ 629 | 🐛 1 | 🌐 Python | 📅 2026-11-24 - 从传统堪舆典籍中整理玄空飞星、八宅明镜与择日方法，形成以三元世家传人视角为人格的风水顾问技能。
-* [Master-skill](https://github.com/xr843/Master-skill) ⭐ 608 | 🐛 7 | 🌐 Python | 📅 2026-11-26 - 基于佛教经典文献整理汉传佛教的教学风格与讲解视角。
+* [赛博算命 Skill](https://github.com/jinchenma94/bazi-skill) ⭐ 4,321 | 🐛 14 | 🌐 Python | 📅 2026-08-17 - 基于出生信息与传统命理典籍整理四柱排盘与分析方法。
+* [Numerologist Skills](https://github.com/FANzR-arch/Numerologist_skills) ⭐ 2,255 | 🐛 0 | 🌐 Python | 📅 2026-11-28 - 用结构化知识库与脚本化约束整理奇门遁甲、紫微斗数等术数技能。
+* [月老·姻缘测算 Skills](https://github.com/Ming-H/yinyuan-skills) ⭐ 662 | 🐛 4 | 📅 2026-04-05 - 将姻缘测算整理为多模式传统术数技能，用于合婚、求签与桃花运势分析。
+* [堪舆子](https://github.com/voidforall/fengshui.skill) ⭐ 630 | 🐛 1 | 🌐 Python | 📅 2026-11-24 - 从传统堪舆典籍中整理玄空飞星、八宅明镜与择日方法，形成以三元世家传人视角为人格的风水顾问技能。
+* [Master-skill](https://github.com/xr843/Master-skill) ⭐ 609 | 🐛 10 | 🌐 Python | 📅 2026-11-30 - 基于佛教经典文献整理汉传佛教的教学风格与讲解视角。
 * [金刚经.skill](https://github.com/dull-bird/diamond-sutra-skill) ⭐ 16 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-05 - 基于《金刚经》及相关解读整理佛学讲解框架，形成可对话的专门化技能。
 
 ## 贡献
 
-申请新增收录请先提交 issue 表单；维护者审核并添加 `approved` 标签后，工作流会自动生成 PR。
+申请新增收录请先提交 issue 表单。维护者审核并添加 `approved` 标签后，工作流会准备收录改动供审阅。
 
 如果你是在修复现有条目、文档或失效链接，仍可直接提交 PR。具体约定见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
 
-<!-- Verified on DartNode: DNOS-6E3A3367 -->
+<!-- Verified on DartNode: DNOS-D2832C43 -->
 
 [![Powered by DartNode](https://dartnode.com/branding/DN-Open-Source-sm.png)](https://dartnode.com "Powered by DartNode - Free VPS for Open Source")
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
