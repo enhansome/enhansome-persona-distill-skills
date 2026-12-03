@@ -11,7 +11,7 @@
           "repo_info": {
             "archived": false,
             "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
-            "homepage": null,
+            "homepage": "https://www.huasheng.ai/skills/nuwa-skill/",
             "id": 1201730379,
             "language": "Python",
             "license": "MIT",
@@ -19,7 +19,7 @@
             "open_issues": 1,
             "owner": "alchaincyf",
             "repo": "nuwa-skill",
-            "stars": 39522,
+            "stars": 39654,
             "topics": [
               "agent-skills",
               "ai-agents",
@@ -61,7 +61,7 @@
             "open_issues": 22,
             "owner": "notdog1998",
             "repo": "yourself-skill",
-            "stars": 3558,
+            "stars": 3563,
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
@@ -82,7 +82,7 @@
             "open_issues": 8,
             "owner": "agenmod",
             "repo": "immortal-skill",
-            "stars": 1169,
+            "stars": 1171,
             "topics": [
               "agent-skills",
               "ai-agent",
@@ -117,7 +117,7 @@
             "open_issues": 0,
             "owner": "swaylq",
             "repo": "master-skill",
-            "stars": 233,
+            "stars": 234,
             "topics": [
               "agent",
               "agent-skills",
@@ -152,7 +152,7 @@
             "open_issues": 2,
             "owner": "YIKUAIBANZI",
             "repo": "forge-skill",
-            "stars": 139,
+            "stars": 140,
             "topics": [
               "ai-agent",
               "claude-code",
@@ -446,10 +446,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-10-13T05:57:17Z",
-            "open_issues": 75,
+            "open_issues": 72,
             "owner": "titanwings",
             "repo": "distilly",
-            "stars": 26981,
+            "stars": 26999,
             "topics": [
               "agent-skills",
               "agentic-ai",
@@ -638,7 +638,7 @@
             "open_issues": 21,
             "owner": "therealXiaomanChu",
             "repo": "ex-skill",
-            "stars": 6678,
+            "stars": 6684,
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
@@ -659,7 +659,7 @@
             "open_issues": 4,
             "owner": "xiaoheizi8",
             "repo": "crush-skills",
-            "stars": 377,
+            "stars": 376,
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
@@ -680,7 +680,7 @@
             "open_issues": 3,
             "owner": "TammyTan516",
             "repo": "relationship-training-skill",
-            "stars": 137,
+            "stars": 138,
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
@@ -701,7 +701,7 @@
             "open_issues": 2,
             "owner": "xiaoheizi8",
             "repo": "parents-skills",
-            "stars": 59,
+            "stars": 60,
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
@@ -743,7 +743,7 @@
             "open_issues": 0,
             "owner": "henryjohnbrand",
             "repo": "brother-skill",
-            "stars": 20,
+            "stars": 21,
             "topics": [
               "ai-agents",
               "bro",
@@ -804,7 +804,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "zhangxuefeng-skill",
-            "stars": 10851,
+            "stars": 10862,
             "topics": [
               "agent-skills",
               "career-planning",
@@ -846,7 +846,7 @@
             "open_issues": 21,
             "owner": "HughYau",
             "repo": "qiushi-skill",
-            "stars": 3952,
+            "stars": 3958,
             "topics": [
               "ai-agents",
               "methodology",
@@ -872,7 +872,7 @@
             "open_issues": 19,
             "owner": "hotcoffeeshake",
             "repo": "tong-jincheng-skill",
-            "stars": 3017,
+            "stars": 3023,
             "topics": [
               "ai-wingman",
               "claude-code",
@@ -903,7 +903,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "x-mentor-skill",
-            "stars": 1359,
+            "stars": 1360,
             "topics": [
               "agent-skills",
               "claude-code",
@@ -1007,7 +1007,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "elon-musk-skill",
-            "stars": 588,
+            "stars": 590,
             "topics": [
               "agent-skills",
               "claude-code",
@@ -1048,7 +1048,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "munger-skill",
-            "stars": 411,
+            "stars": 412,
             "topics": [
               "agent-skills",
               "charlie-munger",
@@ -1089,7 +1089,7 @@
             "open_issues": 0,
             "owner": "SamadhiFire",
             "repo": "xinqingnian-maoxuan-skill",
-            "stars": 380,
+            "stars": 382,
             "topics": [
               "aiskills",
               "maoxuan",
@@ -1115,7 +1115,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "karpathy-skill",
-            "stars": 335,
+            "stars": 336,
             "topics": [
               "agent-skills",
               "claude-code",
@@ -1300,7 +1300,7 @@
             "open_issues": 3,
             "owner": "will2025btc",
             "repo": "buffett-perspective",
-            "stars": 218,
+            "stars": 223,
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
@@ -1576,7 +1576,7 @@
             "open_issues": 1,
             "owner": "lucasbabur",
             "repo": "jp-essay",
-            "stars": 55,
+            "stars": 54,
             "topics": [
               "ai-writing",
               "claude-code",
@@ -1959,7 +1959,7 @@
             "open_issues": 14,
             "owner": "jinchenma94",
             "repo": "bazi-skill",
-            "stars": 4332,
+            "stars": 4347,
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
@@ -1980,7 +1980,7 @@
             "open_issues": 0,
             "owner": "FANzR-arch",
             "repo": "Numerologist_skills",
-            "stars": 2262,
+            "stars": 2273,
             "topics": [
               "agent-skills",
               "chinese-astrology",
@@ -2009,7 +2009,7 @@
             "open_issues": 4,
             "owner": "Ming-H",
             "repo": "yinyuan-skills",
-            "stars": 665,
+            "stars": 668,
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
@@ -2030,7 +2030,7 @@
             "open_issues": 1,
             "owner": "voidforall",
             "repo": "fengshui.skill",
-            "stars": 634,
+            "stars": 640,
             "topics": []
           },
           "first_seen": "2026-10-03T14:18:07.870Z"
@@ -2051,7 +2051,7 @@
             "open_issues": 10,
             "owner": "xr843",
             "repo": "Master-skill",
-            "stars": 610,
+            "stars": 611,
             "topics": [
               "agent-skills",
               "ai-persona",
@@ -2100,7 +2100,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:50:03.498Z",
+    "last_updated": "2026-12-03T11:26:26.084Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
@@ -2108,11 +2108,11 @@
       "id": 1203185600,
       "language": "JavaScript",
       "license": "CC0-1.0",
-      "last_commit": "2026-12-01T17:05:14Z",
+      "last_commit": "2026-12-03T08:36:11Z",
       "open_issues": 1,
-      "owner": "ftyguybiuiunhiuhniuu",
-      "repo": "fase",
-      "stars": 4771,
+      "owner": "arferferferfer",
+      "repo": "asfaf",
+      "stars": 4772,
       "topics": [
         "agent-skills",
         "awesome",
@@ -2120,9 +2120,9 @@
         "persona-distill"
       ]
     },
-    "original_repository_sha": "23ae8289d4489e8bbc5e10e709c13c6117861647",
+    "original_repository_sha": "ee046dfe09cb5e3fc9f100127d2a65dbc00c72f5",
     "enhanced_repository": "enhansome/enhansome-persona-distill-skills",
     "enhanced_repository_description": null,
-    "title": "Awesome fase with stars"
+    "title": "Awesome asfaf with stars"
   }
 }
